@@ -3,12 +3,12 @@
     "username": "vsprime2004",
     "rating": 2043,
     "maxRating": 2043,
-    "solved": 1149,
-    "easySolved": 315,
+    "solved": 1150,
+    "easySolved": 316,
     "mediumSolved": 629,
     "hardSolved": 205,
     "percentile": "Top 2.1%",
-    "ranking": 23573,
+    "ranking": 23507,
     "badges": [
       {
         "id": "10293284",
@@ -308,5 +308,5 @@
     "globalRank": 0,
     "countryRank": 0
   },
-  "lastUpdated": "2027-01-01"
+  "lastUpdated": "2027-01-02"
 }
